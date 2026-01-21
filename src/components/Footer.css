@@ -1,0 +1,14 @@
+ .footer{
+    background: #28323f;
+    padding: 1rem;
+    text-align: center;
+    margin-top: 4%;
+    color: white;
+    
+
+}
+@media(max-width:600px){
+.footer{
+    margin-top: 250px;
+}
+}

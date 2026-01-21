@@ -1,0 +1,21 @@
+.nav{
+    background: #334155;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 2%;
+    
+}
+.nav-link{
+    color: #f8fafc;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+.log-out{
+    background-color: #445bef;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
